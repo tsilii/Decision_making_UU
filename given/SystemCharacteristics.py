@@ -1,0 +1,1 @@
+from v2_SystemCharacteristics import get_fixed_data
